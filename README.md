@@ -1,6 +1,5 @@
-# Hi there, I'm Lee eunsoo 👋
-
-Apple Platform Developer crafting native experiences across iOS, iPadOS, and macOS.
+# Hi there, I'm LEE EUNSOO 👋
+Apple Platform Developer from korea
 
 ## 🚀 About Me
 - 🍎 **Multi-Platform Developer**: Building native applications for the entire Apple ecosystem
