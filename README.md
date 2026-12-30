@@ -27,8 +27,11 @@ Apple Platform Developer from korea
 ## Personal Projects
 
 ### [Sliuk](https://github.com/ieunsoo/iOS-SilukProject) - iOS
+Facial training app 
+
 
 ### [DDendaing](https://github.com/ieunsoo/ddendaing) - iOS
+Korean airport schedule tracker app
 
 
 ## Team Projects
