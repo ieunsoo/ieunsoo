@@ -17,18 +17,21 @@ Apple Platform Developer from korea
 - SwiftData, Core Data
 - MapKit, PencilKit, PDFKit, HealthKit
 
-**Platform-Specific Experience**
-- **iOS**: HealthKit integration, Background processing
-- **iPadOS**: Apple Pencil interaction, Multi-window support
-- **macOS**: Sandbox environment, Menu bar apps, File I/O
-
 **Tools & Practices**
 - Xcode, Git Flow
 - MVVM Architecture
 - App Store Connect
 - Universal App Development
 
-## 📱 Featured Projects
+
+## Personal Projects
+
+### [Sliuk](https://github.com/ieunsoo/iOS-SilukProject) - iOS
+
+### [DDendaing](https://github.com/ieunsoo/ddendaing) - iOS
+
+
+## Team Projects
 
 ### Scenergy(private) - macOS
 Native desktop solution for film production workflow automation
@@ -48,13 +51,11 @@ Fitness tracking app for swimming enthusiasts
 - Background synchronization for reliable data collection
 - iPhone-optimized interface for quick workout logging
 
-## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ieunsoo&show_icons=true&theme=default)
-
 ## 📫 Connect with Me
+- **E-Mail**: lesljkpyi@gmail.com
 - **GitHub**: [@ieunsoo](https://github.com/ieunsoo)
 - **Blog**: [velog.io/@fox_hunter](https://velog.io/@fox_hunter)
-- **LinkedIn**: [linkedin.com/in/ieunsoo](https://linkedin.com/in/ieunsoo)
+- **LinkedIn**: [linkedin.com/in/ieunsu](https://linkedin.com/in/ieunsu)
 
 ---
 💡 *"Embracing the unique possibilities of each Apple platform to create seamless, native experiences"*
